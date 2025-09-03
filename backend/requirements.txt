@@ -1,0 +1,7 @@
+flask
+flask-cors
+python-docx
+python-pptx
+docx2pdf
+reportlab
+

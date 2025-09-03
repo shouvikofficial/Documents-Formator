@@ -1,0 +1,181 @@
+/* Modern Gradient & Card Style CSS */
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: linear-gradient(135deg, #f3f4f6, #e5e7eb);
+  color: #1f2937;
+  min-height: 100vh;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 32px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+/* Headings */
+h1, h2, h3 {
+  margin-bottom: 16px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Flex rows */
+.row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* Card style fields */
+.field {
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+  background: #f9fafb;
+  border-radius: 16px;
+  padding: 12px 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: all 0.2s ease;
+}
+
+.field:hover {
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+/* Floating labels */
+.field label {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+/* Inputs, selects, textareas */
+.field input,
+.field select,
+.field textarea {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 15px;
+  background: #ffffff;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+  transition: all 0.2s ease;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Textareas */
+.field textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Buttons */
+.actions {
+  margin: 20px 0;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 14px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 12px rgba(37,99,235,0.25);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(37,99,235,0.35);
+}
+
+button.secondary {
+  background: linear-gradient(90deg, #475569, #64748b);
+  box-shadow: 0 6px 12px rgba(71,85,105,0.25);
+}
+
+button.secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(71,85,105,0.35);
+}
+
+/* GPT Prompt Box */
+pre.prompt {
+  background: #111827;
+  color: #d7e8ff;
+  padding: 18px;
+  border-radius: 16px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  font-family: 'Fira Code', monospace;
+  font-size: 14px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+/* Modern Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 24px 0;
+  font-size: 14px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.05);
+}
+
+table th,
+table td {
+  padding: 14px 16px;
+  text-align: left;
+}
+
+table th {
+  background: #f3f4f6;
+  font-weight: 700;
+  color: #111827;
+}
+
+table tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+table tr:hover {
+  background: #e0f2fe;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+  }
+  .field {
+    flex: 1 1 100%;
+  }
+}
